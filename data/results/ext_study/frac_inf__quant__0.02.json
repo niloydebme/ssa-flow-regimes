@@ -1,0 +1,76 @@
+{
+ "ssa": {
+  "hits": 11,
+  "misses": 29,
+  "fa": 0.275,
+  "radial": 0.6,
+  "correct": 0.3,
+  "spurious": 0.15,
+  "hit_rate": 0.275
+ },
+ "ssa_pw": {
+  "hits": 13,
+  "misses": 27,
+  "fa": 0.35,
+  "radial": 1.0,
+  "correct": 0.175,
+  "spurious": 0.925,
+  "hit_rate": 0.325
+ },
+ "rpelt": {
+  "hits": 40,
+  "misses": 0,
+  "fa": 9.475,
+  "radial": 0.475,
+  "correct": 0.35,
+  "spurious": 0.025,
+  "hit_rate": 1.0
+ },
+ "rpelt_cal": {
+  "hits": 40,
+  "misses": 0,
+  "fa": 9.95,
+  "radial": 0.475,
+  "correct": 0.0,
+  "spurious": 0.475,
+  "hit_rate": 1.0
+ },
+ "rpelt_pw": {
+  "hits": 40,
+  "misses": 0,
+  "fa": 5.125,
+  "radial": 0.7,
+  "correct": 0.05,
+  "spurious": 0.3,
+  "hit_rate": 1.0
+ },
+ "lpelt": {
+  "hits": 40,
+  "misses": 0,
+  "fa": 16.375,
+  "radial": 0.475,
+  "correct": 0.0,
+  "spurious": 0.0,
+  "hit_rate": 1.0
+ },
+ "bourdet": {
+  "hits": 0,
+  "misses": 40,
+  "fa": 0.05,
+  "radial": 0.0,
+  "correct": 0.0,
+  "spurious": 0.0,
+  "hit_rate": 0.0
+ },
+ "none": {
+  "hits": 0,
+  "misses": 0,
+  "fa": 0.0,
+  "radial": 0.725,
+  "correct": 0.3,
+  "spurious": 0.075,
+  "hit_rate": null
+ },
+ "rho_mean": 0.02883683742215389,
+ "n_transitions": 1
+}

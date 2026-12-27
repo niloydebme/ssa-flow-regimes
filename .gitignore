@@ -1,0 +1,14 @@
+# build output of the figures
+build/
+
+# text of the paper, kept locally
+manuscript/
+
+# field records distributed with Horne (1995)
+data/field/horne1995/
+
+# run status and caches
+progress_*.txt
+data/results/extra_curved_log.txt
+__pycache__/
+*.pyc

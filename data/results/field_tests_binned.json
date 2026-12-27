@@ -1,0 +1,63 @@
+{
+ "Bourdet 1983, Example 2": {
+  "published": {
+   "kh": 1630.0,
+   "model": "storage and skin, homogeneous (acidised)",
+   "m_prime": 42.23
+  },
+  "n_points": 102,
+  "n_bins": 4,
+  "dt_first_bin": 13.359053762876652,
+  "dt_last_bin": 15.9281,
+  "noise_sample": 0.16947297454393198,
+  "noise_bin": 0.16947297454393198,
+  "eps": 0.004013088523376322,
+  "note": "too few bins for the detector"
+ },
+ "Horne 1995, Test 1": {
+  "published": {
+   "kh": 1795.0,
+   "model": "storage and skin, homogeneous (buildup after long production, analysed as a drawdown)",
+   "m_prime": 14.177
+  },
+  "n_points": 499,
+  "n_bins": 117,
+  "dt_first_bin": 1.9367884748858955,
+  "dt_last_bin": 163.348,
+  "noise_sample": 0.024331477059529368,
+  "noise_bin": 0.012165738529764684,
+  "eps": 0.000858150464147591,
+  "change_points_dt": [
+   2.1729,
+   4.3351,
+   10.8891,
+   25.3316,
+   68.7056,
+   153.8123
+  ],
+  "segments": [],
+  "threshold": 2.3905454610399537
+ },
+ "Horne 1995, Test 15": {
+  "published": {
+   "kh": 16819.86,
+   "model": "storage and skin, homogeneous (falloff)",
+   "m_prime": 39.775
+  },
+  "n_points": 306,
+  "n_bins": 87,
+  "dt_first_bin": 2.5629468413644143,
+  "dt_last_bin": 76.59,
+  "noise_sample": 0.23605164311475318,
+  "noise_bin": 0.13628447969495622,
+  "eps": 0.0034264075945582614,
+  "change_points_dt": [
+   6.7282,
+   12.5321,
+   28.6737,
+   54.8358
+  ],
+  "segments": [],
+  "threshold": 2.1685923854937457
+ }
+}

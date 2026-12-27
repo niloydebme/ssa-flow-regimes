@@ -1,0 +1,4610 @@
+{
+ "cells": {
+  "homog_k200_S0__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.9,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.9,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.9,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.3,
+    "fa": 0.35,
+    "correct": 0.5
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.75
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.4,
+    "correct": 0.55
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.7,
+    "correct": 0.85
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.875,
+    "fa": 0.1,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.9,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.9,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.65
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.65
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.35
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.65
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.45
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "homog_k200_S0__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.75,
+    "fa": 0.4,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.75,
+    "fa": 0.3,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.75,
+    "fa": 0.15,
+    "correct": 0.95
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.575,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.925,
+    "fa": 0.5,
+    "correct": 0.9
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.95,
+    "fa": 2.3,
+    "correct": 0.5
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 2.85,
+    "correct": 0.85
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.75,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.75,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.75,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "homog_k50_S2__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 1.0,
+    "fa": 0.4,
+    "correct": 0.75
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.35,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 1.0,
+    "fa": 0.15,
+    "correct": 0.95
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.3,
+    "correct": 0.9
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 2.35,
+    "correct": 0.7
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.95,
+    "fa": 0.45,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 1.0,
+    "fa": 0.35,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 1.0,
+    "fa": 0.35,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.4
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   }
+  },
+  "homog_k10_S5__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.95
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.925,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.4,
+    "correct": 0.75
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.9,
+    "correct": 0.45
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.95,
+    "fa": 0.1,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "homog_k50_S2__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.975,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.6,
+    "fa": 0.25,
+    "correct": 0.6
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.95,
+    "fa": 0.1,
+    "correct": 0.95
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.35,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.15,
+    "correct": 0.95
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.975,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.975,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.975,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.45
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   }
+  },
+  "homog_k10_S5__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.45
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "comp_k50_10_S2__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.975,
+    "fa": 0.8,
+    "correct": 0.5
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.8,
+    "correct": 0.5
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.975,
+    "fa": 0.8,
+    "correct": 0.5
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.625,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.05,
+    "correct": 0.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.45,
+    "correct": 0.3
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.3,
+    "correct": 0.1
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.975,
+    "fa": 0.9,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.975,
+    "fa": 0.8,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.975,
+    "fa": 0.6,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.25
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.45
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.25
+   }
+  },
+  "fault_k50_S2__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.425,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.25,
+    "correct": 0.9
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.5,
+    "correct": 0.85
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.65
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "comp_k50_10_S2__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.9,
+    "fa": 0.25,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.9,
+    "fa": 0.25,
+    "correct": 0.95
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.9,
+    "fa": 0.25,
+    "correct": 0.95
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.5,
+    "correct": 0.45
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.0,
+    "correct": 0.15
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.0,
+    "correct": 0.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.875,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.9,
+    "fa": 0.25,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.925,
+    "fa": 0.1,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.6
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   }
+  },
+  "fault_k50_S2__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.825,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.45,
+    "correct": 0.75
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.45,
+    "correct": 0.65
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.75,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "frac_inf__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.55,
+    "fa": 1.2,
+    "correct": 0.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.6,
+    "fa": 1.2,
+    "correct": 0.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   }
+  },
+  "frac_inf__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.1,
+    "fa": 0.15,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.1,
+    "fa": 0.15,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.1,
+    "fa": 0.15,
+    "correct": 0.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.15,
+    "fa": 0.7,
+    "correct": 0.05
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.2,
+    "correct": 0.05
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.1,
+    "fa": 0.15,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.1,
+    "fa": 0.15,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.15,
+    "fa": 0.1,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.25
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   }
+  },
+  "channel__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.6,
+    "fa": 0.15,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.95,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.95,
+    "fa": 1.7,
+    "correct": 0.9
+   },
+   "hit window=0.15": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "frac_fin__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.05,
+    "fa": 0.5,
+    "correct": 0.1
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.15,
+    "fa": 0.85,
+    "correct": 0.15
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.35
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.35
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   }
+  },
+  "channel__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.7,
+    "fa": 0.35,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.7,
+    "fa": 0.35,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.7,
+    "fa": 0.35,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.4,
+    "fa": 0.3,
+    "correct": 0.95
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.8,
+    "fa": 0.45,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.825,
+    "fa": 0.7,
+    "correct": 1.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.6,
+    "fa": 0.55,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.7,
+    "fa": 0.35,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.725,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "dualpor__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.225,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.9,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 1.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.65,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.45
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   }
+  },
+  "frac_fin__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.3,
+    "fa": 0.75,
+    "correct": 1.0
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.35,
+    "fa": 0.35,
+    "correct": 1.0
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.0,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "dualpor__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.275,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.5,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 0.4
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.0,
+    "correct": 0.05
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.475,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.2
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.15
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   }
+  },
+  "bu_homog__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.8
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.8
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.8
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.425,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.2,
+    "correct": 0.8
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.875,
+    "fa": 0.45,
+    "correct": 0.6
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.55,
+    "correct": 0.75
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.975,
+    "fa": 0.2,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.25
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.2
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.2
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   }
+  },
+  "bu_homog__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.2,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.975,
+    "fa": 0.05,
+    "correct": 0.75
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.95,
+    "fa": 0.25,
+    "correct": 0.8
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.925,
+    "fa": 0.05,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.95,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.65
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.55
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   }
+  },
+  "bu_fault__0.02": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 1.0,
+    "fa": 0.45,
+    "correct": 0.5
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.45,
+    "correct": 0.5
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 1.0,
+    "fa": 0.45,
+    "correct": 0.5
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.4,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.3,
+    "correct": 0.65
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.35,
+    "correct": 0.4
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 1.0,
+    "correct": 0.75
+   },
+   "hit window=0.15": {
+    "hit_rate": 1.0,
+    "fa": 0.5,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 1.0,
+    "fa": 0.45,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 1.0,
+    "fa": 0.3,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.5
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.7
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.1
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.3
+   }
+  },
+  "bu_fault__0.05": {
+   "scale=45,30 gap=3": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=5": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "scale=45,30 gap=10": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "scale=30,15 gap=5": {
+    "hit_rate": 0.3,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "scale=45,45 gap=5": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "scale=60,30 gap=5": {
+    "hit_rate": 0.925,
+    "fa": 0.1,
+    "correct": 0.8
+   },
+   "scale=60,45 gap=5": {
+    "hit_rate": 1.0,
+    "fa": 0.05,
+    "correct": 0.85
+   },
+   "hit window=0.15": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.25": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "hit window=0.4": {
+    "hit_rate": 0.525,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_factor=1.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_factor=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.0
+   },
+   "fit_factor=2.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=2.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 1.0
+   },
+   "fit_factor=3.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_factor=3.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.002 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.002 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "fit_floor=0.001 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "fit_floor=0.001 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.8
+   },
+   "fit_floor=0.005 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "fit_floor=0.005 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "tol=0.15 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.15 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.1 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.1 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.2 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.2 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "tol=0.3 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "tol=0.3 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=0.75 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   },
+   "min_decades=0.75 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=0.5 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.95
+   },
+   "min_decades=0.5 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.9
+   },
+   "min_decades=1.0 seeds=ssa": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.75
+   },
+   "min_decades=1.0 seeds=none": {
+    "hit_rate": null,
+    "fa": 0.0,
+    "correct": 0.85
+   }
+  }
+ },
+ "summary": {
+  "scale=45,30 gap=3|0.02": {
+   "hit_rate": 0.7431818181818183,
+   "fa": 0.22272727272727277,
+   "correct": 0.7681818181818181
+  },
+  "scale=45,30 gap=5|0.02": {
+   "hit_rate": 0.7431818181818183,
+   "fa": 0.20909090909090908,
+   "correct": 0.7772727272727273
+  },
+  "scale=45,30 gap=10|0.02": {
+   "hit_rate": 0.7431818181818183,
+   "fa": 0.17727272727272728,
+   "correct": 0.7863636363636364
+  },
+  "scale=30,15 gap=5|0.02": {
+   "hit_rate": 0.4863636363636364,
+   "fa": 0.018181818181818184,
+   "correct": 0.8454545454545456
+  },
+  "scale=45,45 gap=5|0.02": {
+   "hit_rate": 0.7931818181818181,
+   "fa": 0.2590909090909091,
+   "correct": 0.7636363636363636
+  },
+  "scale=60,30 gap=5|0.02": {
+   "hit_rate": 0.9204545454545454,
+   "fa": 0.9636363636363636,
+   "correct": 0.6590909090909091
+  },
+  "scale=60,45 gap=5|0.02": {
+   "hit_rate": 0.9340909090909091,
+   "fa": 1.1636363636363638,
+   "correct": 0.65
+  },
+  "hit window=0.15|0.02": {
+   "hit_rate": 0.7363636363636363,
+   "fa": 0.23636363636363636,
+   "correct": 0.0
+  },
+  "hit window=0.25|0.02": {
+   "hit_rate": 0.7431818181818183,
+   "fa": 0.20909090909090908,
+   "correct": 0.0
+  },
+  "hit window=0.4|0.02": {
+   "hit_rate": 0.7477272727272727,
+   "fa": 0.17272727272727273,
+   "correct": 0.0
+  },
+  "fit_factor=1.5 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "fit_factor=1.5 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "fit_factor=1.0 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.5499999999999999
+  },
+  "fit_factor=1.0 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.781818181818182
+  },
+  "fit_factor=2.0 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7863636363636363
+  },
+  "fit_factor=2.0 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.8772727272727271
+  },
+  "fit_factor=3.0 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7272727272727273
+  },
+  "fit_factor=3.0 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.8454545454545453
+  },
+  "fit_floor=0.002 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "fit_floor=0.002 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "fit_floor=0.001 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "fit_floor=0.001 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.8136363636363636
+  },
+  "fit_floor=0.005 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7999999999999999
+  },
+  "fit_floor=0.005 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7363636363636363
+  },
+  "tol=0.15 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "tol=0.15 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "tol=0.1 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "tol=0.1 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.8681818181818183
+  },
+  "tol=0.2 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "tol=0.2 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "tol=0.3 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "tol=0.3 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "min_decades=0.75 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7772727272727273
+  },
+  "min_decades=0.75 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.890909090909091
+  },
+  "min_decades=0.5 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7636363636363637
+  },
+  "min_decades=0.5 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7545454545454546
+  },
+  "min_decades=1.0 seeds=ssa|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6409090909090909
+  },
+  "min_decades=1.0 seeds=none|0.02": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.609090909090909
+  },
+  "scale=45,30 gap=3|0.05": {
+   "hit_rate": 0.5818181818181818,
+   "fa": 0.06818181818181818,
+   "correct": 0.6863636363636363
+  },
+  "scale=45,30 gap=5|0.05": {
+   "hit_rate": 0.5818181818181818,
+   "fa": 0.06363636363636364,
+   "correct": 0.6909090909090909
+  },
+  "scale=45,30 gap=10|0.05": {
+   "hit_rate": 0.5818181818181818,
+   "fa": 0.06363636363636364,
+   "correct": 0.6909090909090909
+  },
+  "scale=30,15 gap=5|0.05": {
+   "hit_rate": 0.3181818181818182,
+   "fa": 0.0818181818181818,
+   "correct": 0.6181818181818182
+  },
+  "scale=45,45 gap=5|0.05": {
+   "hit_rate": 0.6113636363636363,
+   "fa": 0.11818181818181818,
+   "correct": 0.6227272727272727
+  },
+  "scale=60,30 gap=5|0.05": {
+   "hit_rate": 0.8590909090909092,
+   "fa": 0.3727272727272727,
+   "correct": 0.6090909090909091
+  },
+  "scale=60,45 gap=5|0.05": {
+   "hit_rate": 0.8636363636363636,
+   "fa": 0.4772727272727273,
+   "correct": 0.5954545454545453
+  },
+  "hit window=0.15|0.05": {
+   "hit_rate": 0.5681818181818182,
+   "fa": 0.09090909090909091,
+   "correct": 0.0
+  },
+  "hit window=0.25|0.05": {
+   "hit_rate": 0.5818181818181818,
+   "fa": 0.06363636363636364,
+   "correct": 0.0
+  },
+  "hit window=0.4|0.05": {
+   "hit_rate": 0.5886363636363637,
+   "fa": 0.04090909090909091,
+   "correct": 0.0
+  },
+  "fit_factor=1.5 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "fit_factor=1.5 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6590909090909092
+  },
+  "fit_factor=1.0 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.440909090909091
+  },
+  "fit_factor=1.0 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.5772727272727273
+  },
+  "fit_factor=2.0 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7318181818181819
+  },
+  "fit_factor=2.0 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6681818181818181
+  },
+  "fit_factor=3.0 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.7000000000000001
+  },
+  "fit_factor=3.0 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6454545454545454
+  },
+  "fit_floor=0.002 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "fit_floor=0.002 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6590909090909092
+  },
+  "fit_floor=0.001 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "fit_floor=0.001 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6545454545454544
+  },
+  "fit_floor=0.005 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6818181818181818
+  },
+  "fit_floor=0.005 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6181818181818182
+  },
+  "tol=0.15 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "tol=0.15 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6590909090909092
+  },
+  "tol=0.1 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "tol=0.1 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6863636363636364
+  },
+  "tol=0.2 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "tol=0.2 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6363636363636364
+  },
+  "tol=0.3 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6863636363636364
+  },
+  "tol=0.3 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6136363636363638
+  },
+  "min_decades=0.75 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6909090909090909
+  },
+  "min_decades=0.75 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6590909090909092
+  },
+  "min_decades=0.5 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.640909090909091
+  },
+  "min_decades=0.5 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.6454545454545454
+  },
+  "min_decades=1.0 seeds=ssa|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.5954545454545455
+  },
+  "min_decades=1.0 seeds=none|0.05": {
+   "hit_rate": null,
+   "fa": 0.0,
+   "correct": 0.5818181818181819
+  }
+ }
+}

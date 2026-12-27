@@ -1,0 +1,32 @@
+{
+ "ssa": {
+  "hit_rate": 0.075,
+  "fa": 0.6,
+  "correct": 0.025,
+  "spurious": 0.0
+ },
+ "ssa_conf": {
+  "hit_rate": 0.0375,
+  "fa": 0.475,
+  "correct": 0.025,
+  "spurious": 0.0
+ },
+ "ssa_pw": {
+  "hit_rate": 0.15,
+  "fa": 0.75,
+  "correct": 0.025,
+  "spurious": 0.0
+ },
+ "ssa_pw_conf": {
+  "hit_rate": 0.1125,
+  "fa": 0.5,
+  "correct": 0.025,
+  "spurious": 0.0
+ },
+ "none_pw": {
+  "hit_rate": 0.0,
+  "fa": 0.0,
+  "correct": 0.0,
+  "spurious": 0.0
+ }
+}

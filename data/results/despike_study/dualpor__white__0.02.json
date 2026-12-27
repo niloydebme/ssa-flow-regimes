@@ -1,0 +1,21 @@
+{
+ "hd": {
+  "hit_rate": 0.8625,
+  "fa": 0.0,
+  "correct": 1.0,
+  "spurious": 1.225
+ },
+ "hd_conf": {
+  "hit_rate": 0.6375,
+  "fa": 0.0,
+  "correct": 1.0,
+  "spurious": 2.0
+ },
+ "none_hd": {
+  "hit_rate": 0.0,
+  "fa": 0.0,
+  "correct": 1.0,
+  "spurious": 2.5
+ },
+ "_replaced": 0.0
+}

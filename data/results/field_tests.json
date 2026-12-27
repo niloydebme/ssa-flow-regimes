@@ -1,0 +1,45 @@
+{
+ "Bourdet 1983, Example 2": {
+  "published": {
+   "kh": 1630.0,
+   "S": -3.5,
+   "model": "storage and skin, homogeneous (acidised)",
+   "m_prime": 42.23
+  },
+  "n_points": 102,
+  "n_grid": 130,
+  "noise_psi": 0.16947297454393198,
+  "change_points_dt": [
+   0.011
+  ],
+  "segments": [
+   {
+    "dt_start": 0.00031112,
+    "dt_end": 0.010228684555180449,
+    "n": 1.184,
+    "regime": "transition"
+   },
+   {
+    "dt_start": 0.011024300833093133,
+    "dt_end": 0.22467556063385208,
+    "n": 0.465,
+    "regime": "linear"
+   },
+   {
+    "dt_start": 0.2637664864680424,
+    "dt_end": 2.513803142632248,
+    "n": -0.007,
+    "regime": "radial",
+    "slope_psi": 53.93,
+    "kh": 1276.0
+   },
+   {
+    "dt_start": 3.309298192521813,
+    "dt_end": 15.9281,
+    "n": -0.084,
+    "regime": "transition"
+   }
+  ],
+  "threshold": 4.603902699471389
+ }
+}

@@ -1,0 +1,4622 @@
+{
+ "homog_k10_S5__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.675,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.6625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.5875,
+   "fa": 0.05,
+   "correct": 0.975,
+   "spurious": 0.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.15
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.1
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.075,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.425,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.425,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 0.5
+  },
+  "_replaced": 0.025
+ },
+ "homog_k10_S5__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.4125,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.3
+  },
+  "hd_conf": {
+   "hit_rate": 0.4125,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.3
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.75,
+   "spurious": 0.55
+  },
+  "_replaced": 0.15
+ },
+ "homog_k10_S5__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.6
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.75
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.9,
+   "fa": 0.075,
+   "correct": 0.975,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.9,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__white__0.05": {
+  "hd": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.175
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.3
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.675
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.675
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.775
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__white__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 0.7
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 0.7
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.65
+  },
+  "_replaced": 0.525
+ },
+ "homog_k10_S5__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.575,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "_replaced": 3.7
+ },
+ "homog_k50_S2__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.325,
+   "correct": 0.875,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.7
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__spike__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 3.175
+ },
+ "homog_k10_S5__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.075,
+   "correct": 0.95,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.9875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.05
+ },
+ "homog_k10_S5__spike__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.2,
+   "correct": 0.925,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.175,
+   "correct": 0.95,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 2.35
+ },
+ "homog_k50_S2__white__0.1": {
+  "hd": {
+   "hit_rate": 0.95,
+   "fa": 0.1,
+   "correct": 0.675,
+   "spurious": 0.55
+  },
+  "hd_conf": {
+   "hit_rate": 0.6125,
+   "fa": 0.0,
+   "correct": 0.375,
+   "spurious": 0.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.175,
+   "spurious": 0.75
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__white__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.325,
+   "correct": 0.75,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.875
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.7375,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "_replaced": 0.0
+ },
+ "homog_k10_S5__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.625
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.625
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.75
+  },
+  "_replaced": 4.25
+ },
+ "homog_k50_S2__white__0.05": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.025,
+   "correct": 0.9,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.9125,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.2
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.175,
+   "correct": 0.85,
+   "spurious": 0.35
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.325
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.65
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.1,
+   "correct": 0.9,
+   "spurious": 1.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.85,
+   "fa": 0.025,
+   "correct": 0.95,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.275
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.7875,
+   "fa": 0.325,
+   "correct": 0.65,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.7125,
+   "fa": 0.025,
+   "correct": 0.9,
+   "spurious": 1.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.35
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.4,
+   "correct": 0.775,
+   "spurious": 0.1
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.675
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.325,
+   "fa": 0.4,
+   "correct": 0.25,
+   "spurious": 0.875
+  },
+  "hd_conf": {
+   "hit_rate": 0.25,
+   "fa": 0.0,
+   "correct": 0.425,
+   "spurious": 0.85
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.325,
+   "spurious": 0.9
+  },
+  "_replaced": 0.05
+ },
+ "homog_k50_S2__drift__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.325,
+   "correct": 0.775,
+   "spurious": 0.825
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.825
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.925
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.95,
+   "fa": 0.15,
+   "correct": 0.65,
+   "spurious": 0.75
+  },
+  "hd_conf": {
+   "hit_rate": 0.65,
+   "fa": 0.0,
+   "correct": 0.375,
+   "spurious": 0.75
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.275,
+   "spurious": 0.775
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.3,
+   "correct": 0.95,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.075,
+   "correct": 0.975,
+   "spurious": 1.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.95,
+   "fa": 0.025,
+   "correct": 0.975,
+   "spurious": 1.175
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.9
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.1,
+   "correct": 0.95,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.375
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__quant__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.6,
+   "correct": 0.725,
+   "spurious": 0.25
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.1,
+   "correct": 0.95,
+   "spurious": 0.25
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.25
+  },
+  "_replaced": 0.05
+ },
+ "homog_k50_S2__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.9625,
+   "fa": 0.1,
+   "correct": 0.9,
+   "spurious": 0.75
+  },
+  "hd_conf": {
+   "hit_rate": 0.7,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.725
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.5,
+   "spurious": 0.85
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__spike__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.3,
+   "correct": 0.925,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.1,
+   "correct": 0.975,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.4
+  },
+  "_replaced": 2.0
+ },
+ "homog_k50_S2__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.1,
+   "correct": 0.6,
+   "spurious": 0.675
+  },
+  "hd_conf": {
+   "hit_rate": 0.6625,
+   "fa": 0.0,
+   "correct": 0.475,
+   "spurious": 0.675
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.225,
+   "spurious": 0.75
+  },
+  "_replaced": 3.975
+ },
+ "homog_k50_S2__spike__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.275,
+   "correct": 0.625,
+   "spurious": 0.55
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.1,
+   "correct": 0.75,
+   "spurious": 0.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.7,
+   "spurious": 0.675
+  },
+  "_replaced": 3.4
+ },
+ "homog_k200_S0__white__0.01": {
+  "hd": {
+   "hit_rate": 0.575,
+   "fa": 0.275,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.575,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k50_S2__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.1,
+   "correct": 0.925,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.85,
+   "fa": 0.1,
+   "correct": 0.925,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.275
+  },
+  "_replaced": 3.475
+ },
+ "homog_k200_S0__white__0.02": {
+  "hd": {
+   "hit_rate": 0.7875,
+   "fa": 0.225,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "hd_conf": {
+   "hit_rate": 0.7875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__white__0.05": {
+  "hd": {
+   "hit_rate": 0.95,
+   "fa": 0.05,
+   "correct": 0.7,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.85,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.35,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.125,
+   "fa": 0.75,
+   "correct": 0.6,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.0125,
+   "fa": 0.025,
+   "correct": 0.775,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.025
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.7375,
+   "fa": 0.125,
+   "correct": 0.875,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.6875,
+   "fa": 0.025,
+   "correct": 0.85,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__white__0.1": {
+  "hd": {
+   "hit_rate": 0.475,
+   "fa": 0.1,
+   "correct": 0.8,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.1625,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.375,
+   "fa": 0.275,
+   "correct": 0.8,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.3375,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.55,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.6375,
+   "fa": 0.15,
+   "correct": 0.9,
+   "spurious": 0.55
+  },
+  "hd_conf": {
+   "hit_rate": 0.6375,
+   "fa": 0.05,
+   "correct": 0.9,
+   "spurious": 0.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__drift__0.01": {
+  "hd": {
+   "hit_rate": 0.575,
+   "fa": 0.225,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.575,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.775,
+   "fa": 0.25,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "hd_conf": {
+   "hit_rate": 0.775,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.8875,
+   "fa": 0.075,
+   "correct": 0.725,
+   "spurious": 0.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.8625,
+   "fa": 0.025,
+   "correct": 0.7,
+   "spurious": 0.15
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.4,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.575,
+   "fa": 0.05,
+   "correct": 0.75,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.1625,
+   "fa": 0.0,
+   "correct": 0.75,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.8,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__quant__0.01": {
+  "hd": {
+   "hit_rate": 0.575,
+   "fa": 0.175,
+   "correct": 0.95,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.575,
+   "fa": 0.075,
+   "correct": 0.95,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.75,
+   "fa": 0.55,
+   "correct": 0.875,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.75,
+   "fa": 0.075,
+   "correct": 0.95,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.7375,
+   "fa": 0.85,
+   "correct": 0.825,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.7375,
+   "fa": 0.25,
+   "correct": 0.925,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 1.45
+ },
+ "homog_k200_S0__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.45,
+   "fa": 0.275,
+   "correct": 0.65,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.225,
+   "fa": 0.125,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.0
+  },
+  "_replaced": 3.55
+ },
+ "homog_k200_S0__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.85,
+   "fa": 0.325,
+   "correct": 0.75,
+   "spurious": 0.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.7375,
+   "fa": 0.125,
+   "correct": 0.7,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.4,
+   "spurious": 0.0
+  },
+  "_replaced": 3.075
+ },
+ "homog_k200_S0__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.6375,
+   "fa": 0.15,
+   "correct": 0.675,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.325,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "homog_k200_S0__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.8375,
+   "fa": 0.625,
+   "correct": 0.85,
+   "spurious": 0.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.8375,
+   "fa": 0.1,
+   "correct": 0.95,
+   "spurious": 0.525
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.0
+  },
+  "_replaced": 3.075
+ },
+ "homog_k200_S0__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.925,
+   "fa": 0.1,
+   "correct": 0.7,
+   "spurious": 0.225
+  },
+  "hd_conf": {
+   "hit_rate": 0.9,
+   "fa": 0.025,
+   "correct": 0.7,
+   "spurious": 0.225
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.575,
+   "correct": 0.95,
+   "spurious": 0.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.9375,
+   "fa": 0.475,
+   "correct": 0.95,
+   "spurious": 0.425
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__white__0.02": {
+  "hd": {
+   "hit_rate": 0.725,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.375
+  },
+  "hd_conf": {
+   "hit_rate": 0.5625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.925
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__white__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.325,
+   "spurious": 0.725
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.3,
+   "spurious": 0.725
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.3,
+   "spurious": 0.9
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "hd_conf": {
+   "hit_rate": 0.6,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.75
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.1875,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.925
+  },
+  "hd_conf": {
+   "hit_rate": 0.1875,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 0.925
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.575,
+   "spurious": 0.925
+  },
+  "_replaced": 0.075
+ },
+ "fault_k50_S2__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.375,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.3625,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 1.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 1.25
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.55,
+   "correct": 1.0,
+   "spurious": 0.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.9375,
+   "fa": 0.475,
+   "correct": 1.0,
+   "spurious": 0.35
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.6
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.475,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.475,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.15
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.175
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.7875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.7
+  },
+  "hd_conf": {
+   "hit_rate": 0.5375,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.025
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.4625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.075
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.45,
+   "spurious": 0.6
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.425,
+   "spurious": 0.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.45,
+   "spurious": 0.65
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 1.25,
+   "correct": 0.925,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.9875,
+   "fa": 1.025,
+   "correct": 0.975,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__quant__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "hd_conf": {
+   "hit_rate": 0.7875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.35
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.6
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.45,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.625
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.8
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 0.775
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 0.875
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__spike__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.675,
+   "correct": 0.925,
+   "spurious": 0.25
+  },
+  "hd_conf": {
+   "hit_rate": 0.9375,
+   "fa": 0.6,
+   "correct": 0.925,
+   "spurious": 0.375
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.375
+  },
+  "_replaced": 1.625
+ },
+ "fault_k50_S2__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.25
+  },
+  "_replaced": 3.825
+ },
+ "comp_k50_10_S2__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.85,
+   "correct": 0.575,
+   "spurious": 0.8
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.85,
+   "correct": 0.575,
+   "spurious": 0.8
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.3
+  },
+  "_replaced": 0.0
+ },
+ "fault_k50_S2__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.425,
+   "spurious": 0.5
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.4,
+   "spurious": 0.525
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.4,
+   "spurious": 0.65
+  },
+  "_replaced": 3.8
+ },
+ "fault_k50_S2__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.7,
+   "fa": 0.1,
+   "correct": 0.975,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 1.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.65
+  },
+  "_replaced": 3.5
+ },
+ "comp_k50_10_S2__white__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.875,
+   "correct": 0.5,
+   "spurious": 2.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.875,
+   "correct": 0.5,
+   "spurious": 2.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.8
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__white__0.05": {
+  "hd": {
+   "hit_rate": 0.9125,
+   "fa": 0.375,
+   "correct": 0.825,
+   "spurious": 1.9
+  },
+  "hd_conf": {
+   "hit_rate": 0.7,
+   "fa": 0.125,
+   "correct": 0.9,
+   "spurious": 1.85
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 2.0
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.575
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.25,
+   "spurious": 1.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.25,
+   "spurious": 1.65
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.475,
+   "correct": 0.925,
+   "spurious": 1.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.875,
+   "fa": 0.475,
+   "correct": 0.925,
+   "spurious": 1.525
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.725
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.2125,
+   "fa": 0.0,
+   "correct": 0.25,
+   "spurious": 1.75
+  },
+  "hd_conf": {
+   "hit_rate": 0.2,
+   "fa": 0.0,
+   "correct": 0.25,
+   "spurious": 1.75
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.225,
+   "spurious": 1.65
+  },
+  "_replaced": 0.05
+ },
+ "comp_k50_10_S2__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.9,
+   "correct": 0.45,
+   "spurious": 0.9
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.875,
+   "correct": 0.475,
+   "spurious": 0.9
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.15
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.95,
+   "correct": 0.575,
+   "spurious": 1.925
+  },
+  "hd_conf": {
+   "hit_rate": 0.9875,
+   "fa": 0.95,
+   "correct": 0.575,
+   "spurious": 1.925
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.8
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.7125,
+   "fa": 0.15,
+   "correct": 0.85,
+   "spurious": 1.875
+  },
+  "hd_conf": {
+   "hit_rate": 0.7125,
+   "fa": 0.125,
+   "correct": 0.85,
+   "spurious": 1.875
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 1.775
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.45,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 2.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.425,
+   "fa": 0.0,
+   "correct": 0.575,
+   "spurious": 2.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 2.0
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__quant__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 1.325,
+   "correct": 0.275,
+   "spurious": 1.225
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 1.025,
+   "correct": 0.425,
+   "spurious": 1.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.15
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.175,
+   "spurious": 1.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.525
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.675
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 1.25,
+   "correct": 0.425,
+   "spurious": 0.875
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 1.175,
+   "correct": 0.475,
+   "spurious": 0.875
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.7
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.95,
+   "fa": 0.075,
+   "correct": 0.875,
+   "spurious": 2.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.725,
+   "fa": 0.075,
+   "correct": 0.875,
+   "spurious": 2.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 2.025
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__quant__0.05": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.7,
+   "correct": 0.825,
+   "spurious": 2.75
+  },
+  "hd_conf": {
+   "hit_rate": 0.95,
+   "fa": 0.625,
+   "correct": 0.875,
+   "spurious": 2.475
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 2.0
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.875
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.8,
+   "spurious": 1.85
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.8,
+   "spurious": 1.8
+  },
+  "_replaced": 0.0
+ },
+ "comp_k50_10_S2__spike__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 1.15,
+   "correct": 0.4,
+   "spurious": 0.65
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 1.15,
+   "correct": 0.4,
+   "spurious": 0.65
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.2
+  },
+  "_replaced": 1.725
+ },
+ "comp_k50_10_S2__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.325,
+   "correct": 0.7,
+   "spurious": 2.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.6625,
+   "fa": 0.275,
+   "correct": 0.825,
+   "spurious": 1.875
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.975
+  },
+  "_replaced": 3.75
+ },
+ "comp_k50_10_S2__spike__0.02": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.75,
+   "correct": 0.375,
+   "spurious": 1.55
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.75,
+   "correct": 0.375,
+   "spurious": 1.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.75,
+   "spurious": 1.525
+  },
+  "_replaced": 1.975
+ },
+ "comp_k50_10_S2__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.55
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.575
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.7
+  },
+  "_replaced": 3.3
+ },
+ "frac_inf__white__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__white__0.01": {
+  "hd": {
+   "hit_rate": 0.8,
+   "fa": 0.1,
+   "correct": 0.95,
+   "spurious": 0.825
+  },
+  "hd_conf": {
+   "hit_rate": 0.6,
+   "fa": 0.1,
+   "correct": 0.95,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__white__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__white__0.02": {
+  "hd": {
+   "hit_rate": 0.1,
+   "fa": 0.25,
+   "correct": 0.0,
+   "spurious": 0.35
+  },
+  "hd_conf": {
+   "hit_rate": 0.05,
+   "fa": 0.025,
+   "correct": 0.025,
+   "spurious": 0.225
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.2
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.175
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.175
+  },
+  "_replaced": 0.775
+ },
+ "frac_inf__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.075,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.875
+  },
+  "hd_conf": {
+   "hit_rate": 0.075,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.875
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.875
+  },
+  "_replaced": 0.3
+ },
+ "frac_inf__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 0.35
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 0.35
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 0.35
+  },
+  "_replaced": 0.4
+ },
+ "frac_inf__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.575
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.575
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.575
+  },
+  "_replaced": 0.775
+ },
+ "frac_inf__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.05,
+   "correct": 0.9,
+   "spurious": 0.85
+  },
+  "hd_conf": {
+   "hit_rate": 0.625,
+   "fa": 0.05,
+   "correct": 0.9,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 1.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.05,
+   "fa": 0.175,
+   "correct": 0.0,
+   "spurious": 0.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.05,
+   "fa": 0.025,
+   "correct": 0.0,
+   "spurious": 0.525
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.525
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 2.7,
+   "correct": 0.0,
+   "spurious": 0.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.125,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 58.825
+ },
+ "frac_inf__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__quant__0.01": {
+  "hd": {
+   "hit_rate": 0.925,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.75
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "_replaced": 2.25
+ },
+ "frac_inf__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.05,
+   "correct": 0.825,
+   "spurious": 0.875
+  },
+  "hd_conf": {
+   "hit_rate": 0.675,
+   "fa": 0.05,
+   "correct": 0.85,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 1.0
+  },
+  "_replaced": 3.225
+ },
+ "frac_inf__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.225,
+   "fa": 0.825,
+   "correct": 0.575,
+   "spurious": 0.95
+  },
+  "hd_conf": {
+   "hit_rate": 0.2,
+   "fa": 0.15,
+   "correct": 0.575,
+   "spurious": 0.925
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.55,
+   "spurious": 0.9
+  },
+  "_replaced": 16.05
+ },
+ "frac_inf__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.125,
+   "correct": 0.0,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_inf__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 3.7
+ },
+ "frac_inf__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 4.225
+ },
+ "frac_inf__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.025,
+   "fa": 0.325,
+   "correct": 0.05,
+   "spurious": 0.325
+  },
+  "hd_conf": {
+   "hit_rate": 0.025,
+   "fa": 0.05,
+   "correct": 0.05,
+   "spurious": 0.325
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.05,
+   "spurious": 0.25
+  },
+  "_replaced": 3.9
+ },
+ "frac_fin__white__0.01": {
+  "hd": {
+   "hit_rate": 0.1625,
+   "fa": 0.35,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.1625,
+   "fa": 0.2,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__white__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__white__0.02": {
+  "hd": {
+   "hit_rate": 0.0125,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__white__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.0
+  },
+  "_replaced": 0.025
+ },
+ "frac_fin__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.35,
+   "spurious": 0.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.35,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.35,
+   "spurious": 0.025
+  },
+  "_replaced": 0.55
+ },
+ "frac_fin__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.025
+ },
+ "frac_fin__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.175
+ },
+ "frac_fin__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 0.0
+  },
+  "_replaced": 0.325
+ },
+ "frac_fin__drift__0.01": {
+  "hd": {
+   "hit_rate": 0.05,
+   "fa": 0.475,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.05,
+   "fa": 0.35,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.025
+ },
+ "frac_fin__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__quant__0.01": {
+  "hd": {
+   "hit_rate": 0.3,
+   "fa": 0.25,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.3,
+   "fa": 0.225,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.0125,
+   "fa": 0.125,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.9
+ },
+ "frac_fin__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.5,
+   "correct": 0.55,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.675,
+   "spurious": 0.0
+  },
+  "_replaced": 49.7
+ },
+ "frac_fin__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.1,
+   "spurious": 0.0
+  },
+  "_replaced": 3.775
+ },
+ "frac_fin__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.0
+  },
+  "_replaced": 4.3
+ },
+ "channel__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.125,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "frac_fin__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 4.05
+ },
+ "frac_fin__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.0625,
+   "fa": 0.325,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0625,
+   "fa": 0.175,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 3.825
+ },
+ "channel__white__0.02": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "hd_conf": {
+   "hit_rate": 0.9625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "_replaced": 0.0
+ },
+ "channel__white__0.05": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.225,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.375
+  },
+  "_replaced": 0.0
+ },
+ "channel__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.575,
+   "correct": 0.55,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 0.3
+  },
+  "_replaced": 0.0
+ },
+ "channel__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.8625,
+   "fa": 0.05,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.8625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "_replaced": 0.0
+ },
+ "channel__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.5625,
+   "fa": 0.425,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "hd_conf": {
+   "hit_rate": 0.5625,
+   "fa": 0.075,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.2
+  },
+  "_replaced": 0.0
+ },
+ "channel__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.4375,
+   "fa": 0.475,
+   "correct": 1.0,
+   "spurious": 0.25
+  },
+  "hd_conf": {
+   "hit_rate": 0.4375,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.275
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.5
+  },
+  "_replaced": 0.0
+ },
+ "channel__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "_replaced": 0.0
+ },
+ "channel__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.175,
+   "fa": 0.025,
+   "correct": 0.925,
+   "spurious": 0.4
+  },
+  "hd_conf": {
+   "hit_rate": 0.175,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.4
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.475
+  },
+  "_replaced": 0.125
+ },
+ "channel__drift__0.01": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.1,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.9875,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "channel__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.8,
+   "fa": 0.425,
+   "correct": 1.0,
+   "spurious": 0.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.5375,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.325
+  },
+  "_replaced": 0.0
+ },
+ "channel__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.6,
+   "correct": 0.5,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.725,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.725,
+   "spurious": 0.25
+  },
+  "_replaced": 0.0
+ },
+ "channel__quant__0.01": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.425,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.9875,
+   "fa": 0.075,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "channel__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.875,
+   "fa": 0.3,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.875,
+   "fa": 0.275,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 0.0
+ },
+ "channel__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.9375,
+   "fa": 0.125,
+   "correct": 1.0,
+   "spurious": 0.25
+  },
+  "hd_conf": {
+   "hit_rate": 0.675,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.25
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.85
+  },
+  "_replaced": 0.0
+ },
+ "channel__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.65,
+   "correct": 0.8,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.1
+  },
+  "_replaced": 0.0
+ },
+ "channel__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.975,
+   "fa": 0.45,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.35,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.0
+  },
+  "_replaced": 1.95
+ },
+ "channel__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.9625,
+   "fa": 0.25,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "hd_conf": {
+   "hit_rate": 0.95,
+   "fa": 0.175,
+   "correct": 1.0,
+   "spurious": 0.125
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.125
+  },
+  "_replaced": 3.35
+ },
+ "channel__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.7,
+   "correct": 0.6,
+   "spurious": 0.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.05,
+   "correct": 0.775,
+   "spurious": 0.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.35
+  },
+  "_replaced": 3.525
+ },
+ "channel__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.8375,
+   "fa": 0.35,
+   "correct": 0.95,
+   "spurious": 0.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.025,
+   "correct": 1.0,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.3
+  },
+  "_replaced": 3.475
+ },
+ "dualpor__white__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.625
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.65
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.125
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__white__0.02": {
+  "hd": {
+   "hit_rate": 0.8625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.225
+  },
+  "hd_conf": {
+   "hit_rate": 0.6375,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.5
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__white__0.1": {
+  "hd": {
+   "hit_rate": 0.3,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.0875,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.05
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__white__0.05": {
+  "hd": {
+   "hit_rate": 0.4625,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.325
+  },
+  "hd_conf": {
+   "hit_rate": 0.1875,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.625
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.925
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.6,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.525
+  },
+  "hd_conf": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 2.1
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.3875,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.5
+  },
+  "hd_conf": {
+   "hit_rate": 0.35,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.5
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.975
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.1875,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 1.275
+  },
+  "hd_conf": {
+   "hit_rate": 0.1,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 1.35
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 1.525
+  },
+  "_replaced": 0.15
+ },
+ "dualpor__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.0125,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 1.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 1.15
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 1.15
+  },
+  "_replaced": 0.4
+ },
+ "dualpor__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.725
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.725
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.125
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.725,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.425
+  },
+  "hd_conf": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 2.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 2.5
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.3125,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.125
+  },
+  "hd_conf": {
+   "hit_rate": 0.1,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.05
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.475,
+   "fa": 0.0,
+   "correct": 0.05,
+   "spurious": 0.45
+  },
+  "hd_conf": {
+   "hit_rate": 0.1625,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 0.875
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.025,
+   "spurious": 1.075
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.0
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.7,
+   "fa": 0.1,
+   "correct": 1.0,
+   "spurious": 1.4
+  },
+  "hd_conf": {
+   "hit_rate": 0.6375,
+   "fa": 0.1,
+   "correct": 1.0,
+   "spurious": 1.675
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.35
+  },
+  "_replaced": 1.05
+ },
+ "dualpor__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.45,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.275
+  },
+  "hd_conf": {
+   "hit_rate": 0.125,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.25
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.25
+  },
+  "_replaced": 3.075
+ },
+ "dualpor__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.225,
+   "spurious": 0.825
+  },
+  "hd_conf": {
+   "hit_rate": 0.2375,
+   "fa": 0.0,
+   "correct": 0.25,
+   "spurious": 1.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.2,
+   "spurious": 1.475
+  },
+  "_replaced": 0.0
+ },
+ "dualpor__spike__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.05,
+   "correct": 0.925,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 1.0,
+   "fa": 0.025,
+   "correct": 0.925,
+   "spurious": 1.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 1.975
+  },
+  "_replaced": 3.15
+ },
+ "dualpor__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.8875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.2
+  },
+  "hd_conf": {
+   "hit_rate": 0.625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.925
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 2.45
+  },
+  "_replaced": 3.225
+ },
+ "dualpor__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.4625,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.375
+  },
+  "hd_conf": {
+   "hit_rate": 0.2625,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.55
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 1.0
+  },
+  "_replaced": 3.775
+ },
+ "dualpor__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.2875,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.0875,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.025
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.0,
+   "spurious": 0.025
+  },
+  "_replaced": 3.45
+ },
+ "bu_homog__white__0.01": {
+  "hd": {
+   "hit_rate": 0.8125,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.375
+  },
+  "hd_conf": {
+   "hit_rate": 0.8125,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.375
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.025
+  },
+  "_replaced": 0.05
+ },
+ "bu_homog__white__0.02": {
+  "hd": {
+   "hit_rate": 0.8625,
+   "fa": 0.025,
+   "correct": 0.65,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.8625,
+   "fa": 0.0,
+   "correct": 0.625,
+   "spurious": 1.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.6,
+   "spurious": 1.575
+  },
+  "_replaced": 0.05
+ },
+ "bu_homog__white__0.05": {
+  "hd": {
+   "hit_rate": 0.5375,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.275
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.725
+  },
+  "_replaced": 0.05
+ },
+ "bu_homog__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "_replaced": 0.2
+ },
+ "bu_homog__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.825
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.825
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.9
+  },
+  "_replaced": 1.0
+ },
+ "bu_homog__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.1375,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.45
+  },
+  "hd_conf": {
+   "hit_rate": 0.1375,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.45
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.475
+  },
+  "_replaced": 1.075
+ },
+ "bu_homog__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.0125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "hd_conf": {
+   "hit_rate": 0.0125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "_replaced": 2.125
+ },
+ "bu_homog__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.95
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.95
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.95
+  },
+  "_replaced": 3.575
+ },
+ "bu_homog__drift__0.01": {
+  "hd": {
+   "hit_rate": 0.8125,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.375
+  },
+  "hd_conf": {
+   "hit_rate": 0.8125,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.375
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "_replaced": 0.025
+ },
+ "bu_homog__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.85,
+   "fa": 0.0,
+   "correct": 0.725,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.85,
+   "fa": 0.0,
+   "correct": 0.725,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.45,
+   "spurious": 1.75
+  },
+  "_replaced": 0.025
+ },
+ "bu_homog__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.275
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.35
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.75
+  },
+  "_replaced": 0.125
+ },
+ "bu_homog__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.2
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.9
+  },
+  "_replaced": 0.225
+ },
+ "bu_homog__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.7875,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.7
+  },
+  "hd_conf": {
+   "hit_rate": 0.7875,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.7
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.825,
+   "spurious": 1.225
+  },
+  "_replaced": 0.35
+ },
+ "bu_homog__quant__0.01": {
+  "hd": {
+   "hit_rate": 0.725,
+   "fa": 0.025,
+   "correct": 0.875,
+   "spurious": 0.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.725,
+   "fa": 0.025,
+   "correct": 0.875,
+   "spurious": 0.15
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "_replaced": 0.425
+ },
+ "bu_homog__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.725,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.6625,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.225
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.8
+  },
+  "_replaced": 0.0
+ },
+ "bu_homog__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 1.175
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 1.25
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.875,
+   "spurious": 1.2
+  },
+  "_replaced": 0.2
+ },
+ "bu_homog__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.9,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.9
+  },
+  "hd_conf": {
+   "hit_rate": 0.9,
+   "fa": 0.0,
+   "correct": 0.65,
+   "spurious": 0.9
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.5,
+   "spurious": 1.575
+  },
+  "_replaced": 3.7
+ },
+ "bu_homog__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.075
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 0.925
+  },
+  "_replaced": 5.3
+ },
+ "bu_homog__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.55,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.325
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.525
+  },
+  "_replaced": 3.75
+ },
+ "bu_homog__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.825,
+   "fa": 0.225,
+   "correct": 0.525,
+   "spurious": 0.425
+  },
+  "hd_conf": {
+   "hit_rate": 0.825,
+   "fa": 0.175,
+   "correct": 0.55,
+   "spurious": 0.425
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.075
+  },
+  "_replaced": 2.35
+ },
+ "bu_fault__white__0.01": {
+  "hd": {
+   "hit_rate": 0.9875,
+   "fa": 0.325,
+   "correct": 0.775,
+   "spurious": 0.25
+  },
+  "hd_conf": {
+   "hit_rate": 0.95,
+   "fa": 0.225,
+   "correct": 0.8,
+   "spurious": 0.3
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.95
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__white__0.02": {
+  "hd": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.5
+  },
+  "hd_conf": {
+   "hit_rate": 0.525,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.475
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.375
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__white__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.25
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 1.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.575
+  },
+  "_replaced": 0.2
+ },
+ "bu_fault__white__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.4625,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 0.975
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.85,
+   "spurious": 0.825
+  },
+  "_replaced": 0.35
+ },
+ "bu_fault__ar1__0.01": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.325
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.325
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.925
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__ar1__0.05": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.7,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.7,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.7,
+   "spurious": 1.0
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__ar1__0.02": {
+  "hd": {
+   "hit_rate": 0.15,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "hd_conf": {
+   "hit_rate": 0.15,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.025
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__drift__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.2,
+   "correct": 0.825,
+   "spurious": 0.225
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.175,
+   "correct": 0.825,
+   "spurious": 0.225
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.925
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__ar1__0.1": {
+  "hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.65
+  },
+  "hd_conf": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.65
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.075,
+   "spurious": 0.65
+  },
+  "_replaced": 0.875
+ },
+ "bu_fault__drift__0.02": {
+  "hd": {
+   "hit_rate": 0.5625,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.8
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.8
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.375
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__drift__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.15
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.675
+  },
+  "_replaced": 0.1
+ },
+ "bu_fault__drift__0.1": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.75,
+   "spurious": 1.025
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.9
+  },
+  "_replaced": 0.325
+ },
+ "bu_fault__quant__0.01": {
+  "hd": {
+   "hit_rate": 1.0,
+   "fa": 0.55,
+   "correct": 0.625,
+   "spurious": 0.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.975,
+   "fa": 0.4,
+   "correct": 0.625,
+   "spurious": 0.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.975
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__quant__0.05": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.1
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 1.75
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__quant__0.02": {
+  "hd": {
+   "hit_rate": 0.7875,
+   "fa": 0.025,
+   "correct": 0.975,
+   "spurious": 0.55
+  },
+  "hd_conf": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 1.0,
+   "spurious": 0.575
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__quant__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.9,
+   "spurious": 1.05
+  },
+  "hd_conf": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 1.0
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.975
+  },
+  "_replaced": 0.0
+ },
+ "bu_fault__spike__0.01": {
+  "hd": {
+   "hit_rate": 0.9375,
+   "fa": 0.5,
+   "correct": 0.775,
+   "spurious": 0.225
+  },
+  "hd_conf": {
+   "hit_rate": 0.9125,
+   "fa": 0.425,
+   "correct": 0.775,
+   "spurious": 0.3
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.975,
+   "spurious": 0.7
+  },
+  "_replaced": 1.875
+ },
+ "bu_fault__spike__0.05": {
+  "hd": {
+   "hit_rate": 0.5125,
+   "fa": 0.025,
+   "correct": 0.925,
+   "spurious": 1.075
+  },
+  "hd_conf": {
+   "hit_rate": 0.5125,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.05
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 1.525
+  },
+  "_replaced": 3.95
+ },
+ "bu_fault__spike__0.02": {
+  "hd": {
+   "hit_rate": 0.5875,
+   "fa": 0.025,
+   "correct": 0.9,
+   "spurious": 0.6
+  },
+  "hd_conf": {
+   "hit_rate": 0.5875,
+   "fa": 0.0,
+   "correct": 0.925,
+   "spurious": 0.6
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.95,
+   "spurious": 0.4
+  },
+  "_replaced": 3.1
+ },
+ "bu_fault__spike__0.1": {
+  "hd": {
+   "hit_rate": 0.5,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.725
+  },
+  "hd_conf": {
+   "hit_rate": 0.4875,
+   "fa": 0.0,
+   "correct": 0.775,
+   "spurious": 0.725
+  },
+  "none_hd": {
+   "hit_rate": 0.0,
+   "fa": 0.0,
+   "correct": 0.75,
+   "spurious": 0.8
+  },
+  "_replaced": 5.375
+ }
+}
