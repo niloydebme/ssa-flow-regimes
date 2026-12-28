@@ -1,4 +1,4 @@
-## Singular Spectrum Analysis for Pressure Transients
+### Singular Spectrum Analysis for Pressure Transients
 
 Paper
 
@@ -6,7 +6,7 @@ Paper
 
 This repository contains the code, data, and figures for the paper above. The code applies singular spectrum analysis (SSA) to a well-test pressure record sampled uniformly in log time. Each classical flow regime is a series of rank at most two, whereas a transition between regimes is not. Optional filters first remove spikes and correlated gauge noise. An SSA change-point statistic then tests each position in the record for a break in this low rank, with a threshold calibrated by Monte Carlo simulation for a 5% false-alarm probability. Each regime between the detected changes is labeled from the recurrence root of its window, and radial flow gives kh = 70.6 qBμ/m′ without computing a pressure derivative. The repository also includes the finite-volume simulator, the 11 simulated cases, and the scripts that reproduce every table and figure in the paper.
 
-## Contents
+### Contents
 
 - `code/` detector, simulator, studies and figure scripts
 - `data/results/` results of every study, as read by the figure scripts
@@ -22,7 +22,7 @@ The main modules in `code/` are
 - `transitions.py` transition intervals from the noise-free derivative
 - `tikzfig.py` figure frame in pgfplots
 
-## Setup
+### Setup
 
 ```
 conda env create -f environment.yml
@@ -31,7 +31,7 @@ conda activate ssa-flow-regimes
 
 The figures need `pdflatex` with the `pgfplots` and `standalone` packages (TeX Live or MiKTeX). All scripts are run from `code/`.
 
-## Reproducing the paper
+### Reproducing the paper
 
 Every study writes its results to `data/results/`. The stored results are those of the paper, so the figures can be rebuilt without rerunning any study.
 
@@ -65,7 +65,7 @@ The studies are run in the order below. Long studies keep each finished cell in 
 
 `run_all.sh` and `run_all.bat` run all steps in this order. Steps 7–13 are the longest.
 
-## Field data
+### Field data
 
 `data/field/bourdet1983_example2_buildup.csv` is the acidised-well buildup of Example 2 in Bourdet, Whittle, Douglas and Pirard (1983), *A new set of type curves simplifies well test analysis*, World Oil 196(6), 95–106, transcribed from the printed table.
 
