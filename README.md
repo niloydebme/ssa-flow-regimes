@@ -1,10 +1,10 @@
-# Flow regimes by singular spectrum analysis in logarithmic time
+## Singular Spectrum Analysis for Pressure Transients
 
-Code, data and figures of the paper
+Paper
 
 > N. Deb and M. M. Rahman, *Calibrated detection and derivative-free identification of flow regimes by singular spectrum analysis of pressure transients in logarithmic time*.
 
-A pressure change sampled uniformly in τ = ln t is, within one flow regime, a series of rank at most two. The detector tests each position of the record for a change of this rank with a statistic calibrated by Monte Carlo simulation for a 5% false-alarm probability on one semilog regime. Each regime is then identified from the recurrence root of its window, and radial flow gives kh = 70.6 qBμ/m′, without a pressure derivative.
+This repository contains the code, data, and figures for the paper above. The code applies singular spectrum analysis (SSA) to a well-test pressure record sampled uniformly in log time. Each classical flow regime is a series of rank at most two, whereas a transition between regimes is not. Optional filters first remove spikes and correlated gauge noise. An SSA change-point statistic then tests each position in the record for a break in this low rank, with a threshold calibrated by Monte Carlo simulation for a 5% false-alarm probability. Each regime between the detected changes is labeled from the recurrence root of its window, and radial flow gives kh = 70.6 qBμ/m′ without computing a pressure derivative. The repository also includes the finite-volume simulator, the 11 simulated cases, and the scripts that reproduce every table and figure in the paper.
 
 ## Contents
 
@@ -12,8 +12,6 @@ A pressure change sampled uniformly in τ = ln t is, within one flow regime, a s
 - `data/results/` results of every study, as read by the figure scripts
 - `data/field/` transcribed field table of Bourdet et al. (1983)
 - `figures/` Figs. 1–12 and the graphical abstract
-
-The text of the paper is not part of this repository.
 
 The main modules in `code/` are
 
